@@ -38,6 +38,8 @@ table {{ border-collapse: collapse; width: 100%; margin-bottom: 1.2mm; font-fami
 th, td {{ border: 1px solid #bbb; padding: 1.5px 3px; vertical-align: middle; }}
 th {{ background: #e8e8e8; text-align: left; font-size: 6.5pt; font-weight: 700; }}
 td.n, th.n {{ text-align: center; white-space: nowrap; }}
+td:first-child, td:nth-child(2) {{ white-space: nowrap; }}
+td {{ line-height: 1.15; }}
 td.warn {{ color: #B8860B; font-weight: 400; }}
 tr {{ break-inside: avoid; }}
 .note {{ font-size: 6.3pt; color: #444; margin: 0.3mm 0; }}
